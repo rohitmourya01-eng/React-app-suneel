@@ -7,7 +7,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-          Edit <code>src/App.js</code> This is the 2nd Version of my app!!!
+          Edit <code>src/App.js</code> This is the 1st Version of my app!!!
         </p>
         <a
           className="App-link"
